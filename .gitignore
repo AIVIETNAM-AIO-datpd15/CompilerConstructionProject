@@ -1,0 +1,13 @@
+# Build artifacts
+*.o
+*.exe
+kplc
+*~
+
+# Temporary and extraction folders
+zip_extracted/
+__MACOSX/
+
+# OS specific files
+.DS_Store
+Thumbs.db
